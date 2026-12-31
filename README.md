@@ -74,7 +74,3 @@ lib/products.ts         the in-memory "database" (replace with a PostgreSQL repo
 - Replace `lib/products.ts` with a repository that queries PostgreSQL, like in your Express projects.
 - Replace the in-class cart with the Zustand store from the state-management session (a Client Component).
 - Deploy to Vercel as in the deploy session: push to GitHub, import the repo, no config needed.
-
-## 7 · The slides
-
-Open `presentation/index.html` in a browser (needs internet once for the fonts). Arrow keys or click to move, **N** shows the facilitator notes, **F** goes fullscreen. The same deck is also online as a Slides artifact.
