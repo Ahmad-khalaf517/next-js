@@ -1,6 +1,6 @@
 # Next.js vs React · interactive class example
 
-The runnable companion to the **Next.js vs React** slides. It uses a simple shop, like in your Express projects.
+A runnable Next.js demo. It uses a simple shop, like in your Express projects.
 Every page is both a demo and a code example: the code on screen is the code in the repo.
 
 ## 1 · Requirements

@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-// [group, [href, label, slides]]
+// [group, [href, label]]
 const NAV: [string, [string, string][]][] = [
   ['Start', [['/', 'Overview']]],
   ['How pages are built', [
