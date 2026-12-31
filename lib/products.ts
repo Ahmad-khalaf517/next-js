@@ -1,5 +1,5 @@
-// The same shop used in the MongoDB and state-management sessions.
-// In a real app this file would call MongoDB / Postgres. It only ever runs on the server.
+// The same shop idea as the projects you've built.
+// In a real app this file would be a repository that queries PostgreSQL, like in your Express projects. It only ever runs on the server.
 export type Product = {
   id: string
   name: string

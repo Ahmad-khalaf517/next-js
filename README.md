@@ -1,6 +1,6 @@
 # Next.js vs React · interactive class example
 
-The runnable companion to the **Next.js vs React** slides. It uses the same shop as the MongoDB and state-management sessions.
+The runnable companion to the **Next.js vs React** slides. It uses a simple shop, like in your Express projects.
 Every page is both a demo and a code example: the code on screen is the code in the repo.
 
 ## 1 · Requirements
@@ -66,12 +66,12 @@ app/
   api/                  products + time Route Handlers
   compare/ quiz/
 components/             client components (the interactive labs)
-lib/products.ts         the in-memory "database" (replace with MongoDB)
+lib/products.ts         the in-memory "database" (replace with a PostgreSQL repository)
 ```
 
 ## 6 · Next steps
 
-- Replace `lib/products.ts` with the Mongoose models from the MongoDB session.
+- Replace `lib/products.ts` with a repository that queries PostgreSQL, like in your Express projects.
 - Replace the in-class cart with the Zustand store from the state-management session (a Client Component).
 - Deploy to Vercel as in the deploy session: push to GitHub, import the repo, no config needed.
 

@@ -33,7 +33,7 @@ export default function Home() {
         <ol>
           <li><Link href="/rendering">Rendering lab</Link>: CSR, SSR, SSG and ISR side by side, with a network simulator</li>
           <li><Link href="/routing">File-based routing</Link>: type a URL, see which file answers it</li>
-          <li><Link href="/shop">Server Components + streaming</Link>: the shop from the MongoDB session, read straight from the server</li>
+          <li><Link href="/shop">Server Components + streaming</Link>: the shop from your earlier projects, read straight from the server</li>
           <li><Link href="/boundary">The &apos;use client&apos; boundary</Link>: choose what ships to the browser</li>
           <li><Link href="/actions">Server Actions + API routes</Link>: a form with no API code</li>
           <li><Link href="/compare">React vs Next.js</Link>: the same page two ways, and a chooser</li>
